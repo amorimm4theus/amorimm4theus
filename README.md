@@ -1,5 +1,15 @@
 <!-- Gerado por scripts/build.py (SVGs) e scripts/anim (animação). Identidade visual: amorim-co.de -->
 
+<!-- recrutador:inicio -->
+**Matheus Amorim** · Desenvolvedor Full Stack e Back-end · Tech Lead · 6 anos de experiência
+
+**Disponível para novas oportunidades** (CLT ou PJ · remoto, híbrido ou com mudança de cidade).
+
+PHP · Laravel · Octane · Node.js · NestJS · TypeScript · React · Next.js · React Native · APIs REST · testes automatizados · MySQL · PostgreSQL · Docker · CI/CD · IA aplicada (LLMs e agentes)
+
+[LinkedIn](https://www.linkedin.com/in/matheus-amorim-44420a203) · [amorim-co.de](https://amorim-co.de) · [matheus@amorim-co.de](mailto:matheus@amorim-co.de)
+<!-- recrutador:fim -->
+
 <a href="https://amorim-co.de"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.gif"><source media="(prefers-color-scheme: light)" srcset="assets/hero-light.gif"><img alt="Monograma M e o domínio amorim-co.de se revelando em texto cifrado" src="assets/hero-dark.gif" width="100%"></picture></a>
 
 <br>
