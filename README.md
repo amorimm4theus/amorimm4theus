@@ -1,7 +1,7 @@
 <!-- Gerado por scripts/build.py (SVGs) e scripts/anim (animação). Identidade visual: amorim-co.de -->
 
 <!-- recrutador:inicio -->
-**Matheus Amorim** · Desenvolvedor Full Stack e Back-end · Tech Lead · 6 anos de experiência
+**Matheus Amorim** · Desenvolvedor Full Stack e Back-end Sênior · Tech Lead · 6 anos de experiência
 
 **Disponível para novas oportunidades** (CLT ou PJ · remoto, híbrido ou com mudança de cidade).
 
